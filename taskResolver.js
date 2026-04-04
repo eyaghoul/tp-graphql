@@ -30,6 +30,7 @@ id: String(tasks.length + 1),
 title,
 description,
 completed,
+duration
 };
 tasks.push(task);
 return task;
